@@ -1,5 +1,3 @@
-function App() {
-  return "App";
+export default function App() {
+  return "Test App";
 }
-
-export default App;
